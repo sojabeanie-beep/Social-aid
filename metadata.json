@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Trusted Resource Finder",
+  "description": "A safe, anonymous, and accessible map for finding food and shelter resources in Brussels.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
